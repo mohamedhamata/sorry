@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For My Meriem ❤️</title>
+<style>
+  body {
+    margin: 0;
+    height: 100vh;
+    background: linear-gradient(135deg, #ffdde1, #ee9ca7);
+    background-size: 200% 200%;
+    animation: bgFlow 12s ease-in-out infinite alternate;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    font-family: "Georgia", serif;
+  }
+  @keyframes bgFlow {
+    0% { background-position: 0% 50%; }
+    100% { background-position: 100% 50%; }
+  }
+
+  /* Intro */
+  .intro {
+    text-align: center;
+    color: #fff;
+    animation: fadeIn 2s ease;
+    position: relative;
+    z-index: 2;
+  }
+  .intro h1 {
+    font-size: 34px;
+    margin-bottom: 15px;
+    text-shadow: 0 0 15px rgba(255,255,255,0.8), 0 0 30px #ffb6c1;
+    animation: glowPulse 3s infinite ease-in-out;
+  }
+  .subtitle {
+    font-size: 18px;
+    margin-top: -5px;
+    margin-bottom: 30px;
+    color: #fff8f8;
+    font-style: italic;
+    text-shadow: 0 0 12px rgba(255,192,203,0.8);
+    animation: fadeIn 3s ease-in-out;
+  }
+
+  /* Button */
+  .intro button {
+    padding: 14px 40px;
+    font-size: 20px;
+    font-weight: bold;
+    border: none;
+    border-radius: 40px;
+    background: linear-gradient(270deg, #ff758c, #ff7eb3, #ff758c);
+    background-size: 400% 400%;
+    color: white;
+    cursor: pointer;
+    box-shadow: 0 0 25px rgba(255, 105, 135, 0.8), 0 0 60px rgba(255,182,193,0.6);
+    animation: shimmer 6s ease infinite, heartbeat 1.5s infinite;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+  .intro button:hover {
+    transform: scale(1.15);
+    box-shadow: 0 0 35px rgba(255, 99, 132, 1), 0 0 70px rgba(255,182,193,0.8);
+  }
+
+  /* Letter */
+  .letter {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 320px;
+    max-width: 90vw;
+    padding: 20px;
+    background: #fffaf0;
+    border: 2px solid #e6c9a8;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+    border-radius: 12px;
+    transform: translate(-50%, -50%) scale(0.5);
+    opacity: 0;
+    transition: transform 2s ease, opacity 2s ease, box-shadow 2s ease;
+    text-align: center;
+    z-index: 3;
+  }
+  .letter.show {
+    transform: translate(-50%, -50%) scale(1);
+    opacity: 1;
+    box-shadow: 0 0 30px rgba(255,182,193,0.8), 0 0 60px rgba(255,105,135,0.6);
+  }
+
+  .letter h1 {
+    font-family: "Brush Script MT", cursive;
+    font-size: 28px;
+    color: #c44569;
+    margin-bottom: 15px;
+  }
+  .letter p {
+    font-size: 16px;
+    line-height: 1.6;
+    color: #5a3e36;
+    white-space: pre-line;
+  }
+
+  /* Sparkle + petals + hearts */
+  .sparkle {
+    position: absolute;
+    width: 6px;
+    height: 6px;
+    background: white;
+    border-radius: 50%;
+    pointer-events: none;
+    animation: sparkleAnim linear forwards;
+  }
+  @keyframes sparkleAnim {
+    0% { opacity: 1; transform: scale(1) translateY(0); }
+    100% { opacity: 0; transform: scale(1.8) translateY(-40px); }
+  }
+
+  .petal {
+    position: fixed;
+    top: -10px;
+    width: 20px;
+    height: 20px;
+    background: radial-gradient(circle, #ffb6c1 40%, transparent 70%);
+    border-radius: 50% 50% 50% 50%;
+    opacity: 0.8;
+    animation: fall linear forwards;
+    pointer-events: none;
+    z-index: 1;
+  }
+  @keyframes fall {
+    0% { transform: translateY(-10px) rotate(0deg); opacity: 1; }
+    100% { transform: translateY(100vh) rotate(360deg); opacity: 0; }
+  }
+
+  .heart {
+    position: fixed;
+    bottom: 0;
+    color: red;
+    animation: floatUp linear forwards;
+    pointer-events: none;
+  }
+  @keyframes floatUp {
+    0% { transform: translateY(0) scale(1); opacity: 1; }
+    100% { transform: translateY(-100vh) scale(1.5); opacity: 0; }
+  }
+
+  /* Effects */
+  @keyframes fadeIn { from {opacity: 0;} to {opacity: 1;} }
+  @keyframes glowPulse {
+    0%, 100% { text-shadow: 0 0 15px #fff, 0 0 30px #ffb6c1; }
+    50% { text-shadow: 0 0 25px #ff9eb5, 0 0 45px #ff7eb3; }
+  }
+  @keyframes shimmer {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+  }
+  @keyframes heartbeat {
+    0% { transform: scale(1); }
+    25% { transform: scale(1.05); }
+    50% { transform: scale(0.97); }
+    75% { transform: scale(1.05); }
+    100% { transform: scale(1); }
+  }
+</style>
+</head>
+<body>
+
+<!-- Intro -->
+<div class="intro" id="intro">
+  <h1 id="sparkleText">For My Dearest Meriem ❤️</h1>
+  <p class="subtitle">My heart beats only for you, my love 🌹</p>
+  <button onclick="showLetter()">💌 Open My Love Letter 💌</button>
+</div>
+
+<!-- Letter -->
+<div class="letter" id="letter">
+  <h1>My Dearest Meriem ❤️</h1>
+  <p id="letterText"></p>
+</div>
+
+<!-- Music -->
+<audio id="bg-music" loop playsinline>
+  <source src="https://www.bensound.com/bensound-music/bensound-romantic.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+const letterContent = `You are the only one I see, the only one my heart desires.  
+When I said those words, I never meant another—  
+I meant only you, my beautiful Meriem. 🌹  
+
+Forgive my clumsy words, my love,  
+for no beauty compares to yours,  
+no smile shines brighter than yours,  
+and no heart beats closer to mine than yours.  
+
+I want you to know this:  
+even in my silence, I am thinking of you,  
+even in my mistakes, I am loving you,  
+and even in my flaws, I am yours. 💖  
+
+You are my today, my tomorrow,  
+and every dream I never want to wake from.  
+
+Forever yours, always and only,  
+💖 Your love`;
+
+function showLetter() {
+  const intro = document.getElementById("intro");
+  const letter = document.getElementById("letter");
+  const textEl = document.getElementById("letterText");
+  const music = document.getElementById("bg-music");
+
+  intro.style.display = "none";
+  letter.classList.add("show");
+
+  // Fade-in music
+  music.volume = 0;
+  music.play().catch(() => {});
+  let vol = 0;
+  const fade = setInterval(() => {
+    if (vol < 1) {
+      vol += 0.05;
+      music.volume = vol;
+    } else clearInterval(fade);
+  }, 200);
+
+  // Handwritten effect
+  let i = 0;
+  function typeWriter() {
+    if (i < letterContent.length) {
+      textEl.textContent += letterContent.charAt(i);
+      i++;
+      setTimeout(typeWriter, 40);
+    }
+  }
+  typeWriter();
+
+  // Floating hearts
+  setInterval(() => {
+    const heart = document.createElement("div");
+    heart.classList.add("heart");
+    heart.innerHTML = "❤️";
+    heart.style.left = Math.random() * 100 + "vw";
+    heart.style.fontSize = Math.random() * 20 + 15 + "px";
+    heart.style.animationDuration = (Math.random() * 4 + 4) + "s";
+    document.body.appendChild(heart);
+    setTimeout(() => heart.remove(), 7000);
+  }, 600);
+}
+
+// Sparkles for intro text
+setInterval(() => {
+  const sparkle = document.createElement("div");
+  sparkle.classList.add("sparkle");
+  sparkle.style.left = (sparkleText.offsetLeft + Math.random() * sparkleText.offsetWidth) + "px";
+  sparkle.style.top = (sparkleText.offsetTop + Math.random() * sparkleText.offsetHeight) + "px";
+  sparkle.style.animationDuration = (Math.random() * 1.5 + 1) + "s";
+  document.body.appendChild(sparkle);
+  setTimeout(() => sparkle.remove(), 2000);
+}, 300);
+
+// Falling petals
+setInterval(() => {
+  const petal = document.createElement("div");
+  petal.classList.add("petal");
+  petal.style.left = Math.random() * 100 + "vw";
+  petal.style.animationDuration = (Math.random() * 5 + 6) + "s";
+  petal.style.transform = `rotate(${Math.random() * 360}deg)`;
+  document.body.appendChild(petal);
+  setTimeout(() => petal.remove(), 10000);
+}, 800);
+</script>
+
+</body>
+</html>
